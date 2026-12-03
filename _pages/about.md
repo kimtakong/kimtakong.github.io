@@ -55,7 +55,7 @@ TODO: CV link. Put the PDF at files/cv.pdf and add this line below:
         <dt>핵심 수치</dt>
         <dd>선행 연구의 적재 규칙 9개 모두 재취급 5.0~42.8% 감소, 사건 시점 갱신 방식 대비 4.2~25.3% 적음</dd>
       </dl>
-      <p class="proj-card__links"><a href="files/thesis_abstract.pdf">초록 (PDF)</a> <a href="#thesis">Thesis</a> <a href="files/2026_apiems_crsf_slides.pdf">APIEMS 2026 발표자료 (PDF)</a></p>
+      <p class="proj-card__links"><a href="files/thesis_abstract.pdf">초록 (PDF)</a> <a href="files/2026_apiems_crsf_slides.pdf">APIEMS 2026 발표자료 (PDF)</a></p>
     </div>
   </div>
   <div class="proj-card">
