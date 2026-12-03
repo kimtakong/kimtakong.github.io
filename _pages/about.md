@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 # Selected Projects card settings
-thesis_figure: "images/proj_thesis_framework.png"  # original thesis figure, unedited
+thesis_figure: "images/proj_apiems_2026_framework.png"  # APIEMS 2026 Fig. 4 (offline training / online re-prediction)
 softlifo_figure: "images/proj_softlifo_framework.png"  # original paper figure, unedited
 show_softlifo_numbers: false  # set to true only after all co-authors have agreed
 ---
@@ -55,7 +55,7 @@ TODO: CV link. Put the PDF at files/cv.pdf and add this line below:
         <dt>핵심 수치</dt>
         <dd>선행 연구의 적재 규칙 9개 모두 재취급 5.0~42.8% 감소, 사건 시점 갱신 방식 대비 4.2~25.3% 적음</dd>
       </dl>
-      <p class="proj-card__links"><a href="files/thesis_abstract.pdf">초록 (PDF)</a> <a href="#thesis">Thesis</a> <a href="#apiems-2026">APIEMS 2026 발표</a></p>
+      <p class="proj-card__links"><a href="files/thesis_abstract.pdf">초록 (PDF)</a> <a href="#thesis">Thesis</a> <a href="files/2026_apiems_crsf_slides.pdf">APIEMS 2026 발표자료 (PDF)</a></p>
     </div>
   </div>
   <div class="proj-card">
@@ -109,7 +109,7 @@ TODO: CV link. Put the PDF at files/cv.pdf and add this line below:
 - **Logistics Optimization**: vehicle routing with three-dimensional loading, AGV charging
 
 # News
-- *2026.12*: Oral presentation at APIEMS 2026 (scheduled, Dec. 1).
+- *2026.12*: Gave an oral presentation at APIEMS 2026 (Dec. 1). [[Slides]](files/2026_apiems_crsf_slides.pdf)
 - *2026.10*: Presented and demonstrated our research at the Promising Technology Exchange Meeting of the SCSC Research Center. [[Video]](https://www.youtube.com/watch?v=RadiuDs2zOs)
 - *2026.08*: Our paper on container dwell time prediction was published in *Transportation Research Part E*.
 - *2026.04*: Filed a Korean patent application on container stacking with generative AI and machine learning.
@@ -147,7 +147,7 @@ Format for a new entry:
 ## Conference Presentations
 - <span id='apiems-2026'></span>**Decision-Time Conditional Residual Survival Function for Import Container Stacking**<br>
   **Takhyeong Kim**, Minseop Kim, Hanbyeol Park, Hyerim Bae<br>
-  *Asia Pacific Industrial Engineering and Management Systems Conference (APIEMS 2026)*, Dec. 2026 (oral presentation, scheduled).<br>
+  *Asia Pacific Industrial Engineering and Management Systems Conference (APIEMS 2026)*, Dec. 2026 (oral presentation, completed). [[Slides]](files/2026_apiems_crsf_slides.pdf)<br>
   <small>Re-querying the CRSF at every decision reduced rehandles by 17.4% against re-queried point predictions and by 12.2–23.8% against static distribution predictions.</small>
 - **[작업 부하 기반 동적 충전 최적화 전략을 통한 AGV 운영 효율 개선](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12484293)** (Improving AGV operational efficiency through a workload-based dynamic charging strategy)<br>
   **김탁형**, 서준혁, 김도희, 이호인, 배혜림<br>
