@@ -171,6 +171,8 @@ put the PPT exported as PDF at files/2025_kiie_agv_charging_slides.pdf -> [[Slid
 - *2026.10* **[Container Dwell Time Prediction and Stacking Location Decision Based on Conditional Residual Survival Functions](https://www.youtube.com/watch?v=RadiuDs2zOs)**, 4th-Year Promising Technology Exchange Meeting (유망기술교류회), Human-Centered Carbon-Neutral Global Supply Chain Research Center (SCSC). Presented the research and a live demonstration of the program to about 70 companies, including terminal operators. [[Video]](https://www.youtube.com/watch?v=RadiuDs2zOs)
 
 # Research Projects
+- *2026.04 – 2026.11* **AI-Based Container Yard Dwell Time Prediction Model for Improving Terminal Productivity at the Port of Busan** (부산항 터미널 생산성 향상을 위한 AI 기반 컨테이너 야드 체류시간 예측 모델 개발)<br>
+  Funded by Busan Techno Park (부산테크노파크). Participating researcher.
 - *2025.09 – 2027.02* Human-Centered Carbon-Neutral Global Supply Chain Research Center (SCSC), Engineering Research Center program.<br>
   Import container dwell time prediction and yard stacking decisions using EDI logs from the Port of Busan: data processing, unstructured-information standardization with generative AI, machine learning and survival models, and validation through stacking simulation.
 
@@ -186,6 +188,11 @@ later, push it to its own repo (e.g. kimtakong/yard-simulator) and link the GitH
 {% endcomment %}
 
 # Honors and Awards
+- *2026.11* 부산광역시장상 우수상 (Busan Metropolitan City Mayor's Award, Excellence Prize), 「지산학 협력 교육과정 개설 및 PBL 지원사업」, 부산대학교 (책임교수: 강상우, 참여교수: 배혜림)<br>
+  <details class="award-cert">
+    <summary>상장 보기 (View certificate)</summary>
+    <a href="images/award_busan_mayor_2026.jpg"><img src="images/award_busan_mayor_2026.jpg" alt="부산광역시장상 우수상 상장, 2026년 11월 26일" loading="lazy"></a>
+  </details>
 - *2025.12* [작물 유용 물질 생산성 예측 모델](https://aida.kisti.re.kr/data/afabd0ff-d22b-4ced-9dee-93094fb5276b), 2025 KISTI AI/DATA 경진대회, 최우수상 (국가과학기술연구회 이사장상). [[Link]](https://aida.kisti.re.kr/data/afabd0ff-d22b-4ced-9dee-93094fb5276b)
 
 # Education

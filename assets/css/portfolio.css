@@ -209,3 +209,28 @@
   margin: 1.4em 0 1.2em;
   line-height: 1.7;
 }
+
+/* ---- Award certificate: click "상장 보기" to expand the image ---- */
+.award-cert {
+  margin-top: 0.4em;
+}
+.award-cert summary {
+  display: inline-block;
+  cursor: pointer;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: #00369f;
+}
+.award-cert summary:hover {
+  text-decoration: underline;
+}
+.award-cert img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin-top: 0.6em;
+  border: 1px solid #d9dde3;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
