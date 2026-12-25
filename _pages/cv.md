@@ -1,11 +1,12 @@
 ---
-permalink: /
+# The CV: the full record in the original page design.
+# Opened from the attachment card on the home page; files/Takhyeong_Kim_CV.pdf is this page printed.
+permalink: /cv.html
 title: ""
+seo_title: "Takhyeong Kim (김탁형) - CV"
+description: "Curriculum vitae of Takhyeong Kim: decision support with machine learning and simulation, publications, awards and experience."
 excerpt: ""
 author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
 # Selected Projects card settings
 thesis_figure: "images/proj_apiems_2026_framework.png"  # APIEMS 2026 Fig. 4 (offline training / online re-prediction)
 softlifo_figure: "images/proj_softlifo_framework.png"  # original paper figure, unedited
@@ -23,19 +24,13 @@ show_softlifo_numbers: false  # set to true only after all co-authors have agree
 
 I am a Master's student at the Graduate School of Data Science, Pusan National University, Korea, and a member of [BAELAB](https://pnubaelab.github.io/) advised by Prof. Hyerim Bae.
 
-My research focuses on data-driven decision making for container terminal operations. I study how the timing and form of a prediction affect the decision it feeds, in particular reducing rehandling in import container yards by re-querying a conditional residual survival function of container dwell time at every stacking decision.
+My research is on decision support with machine learning and simulation. I study how the timing and form of a prediction affect the decision it feeds, and I test the effect by simulation on real operational records. My thesis applies this to import container yards, where re-querying a survival model at every stacking decision reduces rehandling. I have also worked on vehicle routing with three-dimensional loading, AGV charging, and the productivity of useful compounds in crops.
 
-Citations: <a href='https://scholar.google.com/citations?user=fn1WtU4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
-&nbsp;·&nbsp; Email: [glorytak74@pusan.ac.kr](mailto:glorytak74@pusan.ac.kr) / [glorytak74@naver.com](mailto:glorytak74@naver.com)
-
-{% comment %}
-TODO: CV link. Put the PDF at files/cv.pdf and add this line below:
-[Curriculum Vitae (PDF)](files/cv.pdf)
-{% endcomment %}
+<span class="screen-only">Citations: <a href='https://scholar.google.com/citations?user=fn1WtU4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> &nbsp;/&nbsp; </span>Email: [glorytak74@naver.com](mailto:glorytak74@naver.com) / [glorytak74@pusan.ac.kr](mailto:glorytak74@pusan.ac.kr)
 
 <div class="ko-summary" lang="ko">
-  <p>부산대학교 데이터사이언스대학원 석사과정(2027년 2월 졸업 예정)이며, 항만 물류 데이터를 바탕으로 "예측이 실제 운영 결정을 얼마나 개선하는지"를 연구합니다.</p>
-  <p>컨테이너 체류시간을 예측(생존분석, 머신러닝, 생성형 AI 기반 비정형 데이터 정리)하고, 그 예측을 적재 의사결정에 연결해 시뮬레이션으로 검증합니다.</p>
+  <p>부산대학교 데이터사이언스전문대학원 석사과정(2027년 2월 졸업 예정)이며, 머신러닝과 시뮬레이션으로 의사결정 지원을 연구합니다.</p>
+  <p>예측을 언제, 어떤 형태로 전달해야 더 나은 결정으로 이어지는지를 실제 운영 기록과 시뮬레이션으로 검증합니다. 학위논문은 수입 컨테이너 야드 적재가 주제이며, 배송 경로와 3차원 적재, AGV 충전, 작물 유용 물질 생산성 예측도 다뤘습니다.</p>
 </div>
 
 # Selected Projects
@@ -78,7 +73,7 @@ TODO: CV link. Put the PDF at files/cv.pdf and add this line below:
     <a class="proj-card__fig" href="{{ page.softlifo_figure }}"><img src="{{ page.softlifo_figure }}" alt="라스트마일 배송 경로와 3차원 적재 통합 최적화 그림" loading="lazy"></a>
     {% endif %}
     <div class="proj-card__body">
-      <p class="proj-card__tag">Transportation Research Part E 심사 중, 4인 중 3저자</p>
+      <p class="proj-card__tag">Under review, 4인 중 3저자</p>
       <p class="proj-card__title">라스트마일 배송 경로와 3차원 적재 통합 최적화</p>
       <p class="proj-card__desc">하차 순서를 엄격히 지키는 대신, 짐을 옮기는 수고를 비용으로 바꿔 차량 비용과 같은 기준에서 비교했습니다.</p>
       <dl class="proj-card__meta">
@@ -130,10 +125,10 @@ TODO: add more news (newest first). Format:
 - **[Generative AI and Machine learning collaboration for container dwell time prediction via data standardization](https://www.sciencedirect.com/science/article/pii/S1366554526005090)**<br>
   Minseop Kim, **Takhyeong Kim**, Taekhyun Park, Hanbyeol Park, Hyerim Bae<br>
   *Transportation Research Part E: Logistics and Transportation Review*, vol. 216, 105171, 2026. [[DOI]](https://doi.org/10.1016/j.tre.2026.105171)<br>
-  <small>JCR 2025 Q1 · top 2% in Economics (12/626) · JIF 9.3</small>
+  <small>JCR 2025 Q1, top 2% in Economics (12/626), JIF 9.3</small>
 - <span id='soft-lifo'></span>**Soft-LIFO Constraint-Based Optimization for Combined Vehicle Routing and Three-Dimensional Loading in Last-Mile Logistics**<br>
   김예린, 유태선, **김탁형**, 배혜림 (Takhyeong Kim: 3rd of 4 authors)<br>
-  *Transportation Research Part E: Logistics and Transportation Review*, under review.
+  Under review.
 
 {% comment %}
 TODO: replace the Soft-LIFO author line with the confirmed English spellings, keeping the order
@@ -178,7 +173,7 @@ put the PPT exported as PDF at files/2025_kiie_agv_charging_slides.pdf -> [[Slid
 
 # Software
 - **Stacking Simulator**: replays 49 days of EDI event logs in time order, decides stacking positions under nine stacking rules from prior studies, and counts rehandles. Prediction modes (static, event-time update, decision-time re-query) and rules can be swapped to test whether a prediction improves operations.
-- **Yard Simulator**: browser-based 3D visualization of container terminal yard operations built with [three.js](https://threejs.org/). It replays yard activity (vessel calls, quay cranes, stacking and retrieval) with colour modes for container flow, tier and predicted dwell time; clicking a container opens its EDI event timeline with the survival-model estimate of its remaining dwell time. [[Screenshot]](images/proj_yard_simulator_full.jpg) [[Demo video]](files/yard_simulator_demo.mp4)
+- **Yard Simulator**: browser-based 3D visualization of container terminal yard operations built with [three.js](https://threejs.org/). It replays yard activity (vessel calls, quay cranes, stacking and retrieval) with colour modes for container flow, tier and predicted dwell time; clicking a container opens its EDI event timeline with the survival-model estimate of its remaining dwell time. [[Screenshot]](images/proj_yard_simulator_full.jpg) [[Demo video]](files/yard_simulator_demo.mp4)<br class="print-only"><img class="print-only print-shot" src="images/proj_yard_simulator_full.jpg" alt="Yard Simulator screenshot" loading="lazy">
 
 
 {% comment %}
@@ -193,6 +188,7 @@ later, push it to its own repo (e.g. kimtakong/yard-simulator) and link the GitH
     <summary>상장 보기 (View certificate)</summary>
     <a href="images/award_busan_mayor_2026.jpg"><img src="images/award_busan_mayor_2026.jpg" alt="부산광역시장상 우수상 상장, 2026년 11월 26일" loading="lazy"></a>
   </details>
+  <span class="print-only"><a href="images/award_busan_mayor_2026.jpg">[Certificate]</a></span>
 - *2025.12* [작물 유용 물질 생산성 예측 모델](https://aida.kisti.re.kr/data/afabd0ff-d22b-4ced-9dee-93094fb5276b), 2025 KISTI AI/DATA 경진대회, 최우수상 (국가과학기술연구회 이사장상). [[Link]](https://aida.kisti.re.kr/data/afabd0ff-d22b-4ced-9dee-93094fb5276b)
 
 # Education

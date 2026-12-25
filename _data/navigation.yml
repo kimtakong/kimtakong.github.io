@@ -1,20 +1,20 @@
-# main links (anchors on the single-page homepage)
+# Links in the top bar of the CV page (/cv.html). The home page has its own menu in _layouts/portfolio.html.
 main:
   - title: "Projects"
-    url: "/#selected-projects"
+    url: "#selected-projects"
 
   - title: "Publications"
-    url: "/#publications"
+    url: "#publications"
 
   - title: "Talks"
-    url: "/#talks-and-demonstrations"
+    url: "#talks-and-demonstrations"
 
   - title: "Software"
-    url: "/#software"
+    url: "#software"
 
   - title: "Education"
-    url: "/#education"
+    url: "#education"
 
-# TODO: add a CV item once an English CV without address/phone is at files/cv.pdf
-#  - title: "CV"
-#    url: "/files/cv.pdf"
+  - title: "PDF"
+    url: "files/Takhyeong_Kim_CV.pdf"
+    new_tab: true

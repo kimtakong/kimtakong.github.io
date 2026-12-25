@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    {% include seo.html %}
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <script>document.documentElement.className = 'js';</script>
+    <link rel="icon" href="images/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="manifest" href="images/site.webmanifest">
+    <link rel="preload" href="assets/fonts/portfolio-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/portfolio-serif.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/home-tokens.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <!-- The two files above hold the letters used on this page. A letter added later falls back to the full families below. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400..700&display=swap" media="print" onload="this.media='all'">
+  </head>
+  <body>
+    {% include home/icons.html %}
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+    <header class="bar" id="top">
+      <div class="wrap bar__in">
+        <a class="wordmark" href="#top">김탁형 <span lang="en">Takhyeong Kim</span></a>
+        <nav class="bar__nav" aria-label="이 페이지의 절">
+          <a href="#works">대표 연구</a>
+          <a href="#simulator">시뮬레이터</a>
+          <a href="#records">실적</a>
+          <a href="#profile">약력</a>
+          <a href="#contact">연락처</a>
+        </nav>
+        <a class="bar__en" href="cv.html" lang="en" hreflang="en">English</a>
+        <a class="bar__cv" href="{{ page.cv.file }}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>CV</a>
+      </div>
+    </header>
+
+    <main id="main">
+{{ content }}
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot__in">
+        <p>김탁형 <span lang="en">Takhyeong Kim</span></p>
+        <p>마지막 수정 {{ page.updated }}</p>
+      </div>
+    </footer>
+
+    <dialog class="lightbox" aria-label="그림 크게 보기">
+      <form method="dialog"><button class="lightbox__close" aria-label="닫기"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+      <figure><figcaption></figcaption></figure>
+    </dialog>
+
+    {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+    <script src="assets/js/yard.js" defer></script>
+    <script src="assets/js/home.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+<ul class="bio__list">
+  {%- for i in include.items %}
+  <li id="p-{{ i.id }}">
+    {% if i.date %}<p class="bio__date">{{ i.date }}</p>{% endif %}
+    <p class="bio__title">{{ i.title }}</p>
+    {% if i.note %}<p>{{ i.note }}</p>{% endif %}
+    {% if i.more %}<p>{{ i.more }}</p>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>

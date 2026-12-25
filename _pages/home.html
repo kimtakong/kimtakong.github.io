@@ -1,0 +1,28 @@
+---
+# The home page. The words of each section are in _data/ (records.yml, works.yml, profile.yml)
+# and _includes/home/. The full record in the earlier design is _pages/cv.md.
+layout: portfolio
+permalink: /
+seo_title: "김탁형 Takhyeong Kim, Decision Support Research"
+description: "김탁형, 의사결정 지원을 위한 머신러닝 및 시뮬레이션 연구자. 부산대학교 데이터사이언스전문대학원 석사과정, 산업공학 BAELAB 연구실. 대표 연구, 논문, 발표, 수상, 경력과 CV."
+og_locale: ko_KR
+excerpt: ""
+redirect_from:
+  - /about/
+  - /about.html
+updated: "2026년 12월"
+cv:
+  name: "김탁형_CV.pdf"
+  file: "files/Takhyeong_Kim_CV.pdf"
+  pages: 4
+  size: "1.2MB"
+  thumb: "images/cv_page1.png"
+  thumb_w: 360
+  thumb_h: 510
+---
+{% include home/hero.html %}
+{% include home/works.html %}
+{% include home/simulator.html %}
+{% include home/records.html %}
+{% include home/profile.html %}
+{% include home/contact.html %}

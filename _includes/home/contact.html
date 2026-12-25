@@ -1,0 +1,15 @@
+<section class="sec" id="contact" aria-labelledby="contact-h">
+  <div class="wrap sec__grid">
+    <header class="sec__head"><h2 id="contact-h">연락처</h2></header>
+    <div class="contact">
+      <p class="contact__mail"><a href="mailto:glorytak74@naver.com">glorytak74@naver.com</a></p>
+      <p class="contact__mail contact__mail--2"><a href="mailto:glorytak74@pusan.ac.kr">glorytak74@pusan.ac.kr</a></p>
+      <p class="files">
+        <a class="file" href="{{ page.cv.file }}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg><span class="file__name">{{ page.cv.name }}</span> <span class="file__size">PDF, {{ page.cv.pages }}쪽, {{ page.cv.size }}</span></a>
+        <a class="file" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg><span class="file__name">Google Scholar</span></a>
+        <a class="file" href="{{ site.author.orcid }}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg><span class="file__name">ORCID</span></a>
+        <a class="file" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg><span class="file__name">GitHub</span></a>
+      </p>
+    </div>
+  </div>
+</section>

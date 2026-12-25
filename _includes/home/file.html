@@ -1,0 +1,3 @@
+{%- comment -%} One attachment: icon by kind, name, size. Images open in the lightbox. {%- endcomment -%}
+{%- assign f = include.f -%}
+<a class="file" href="{{ f.href }}"{% if f.kind == "image" %} data-zoom="{{ f.caption | escape }}"{% else %} target="_blank" rel="noopener"{% endif %}><svg class="i" aria-hidden="true"><use href="#i-{% case f.kind %}{% when 'pdf' %}file{% when 'video' %}video{% when 'image' %}image{% else %}link{% endcase %}"/></svg><span class="file__name">{{ f.label }}</span>{% if f.size and include.short != true %} <span class="file__size">{% if f.kind == "pdf" %}PDF, {% endif %}{{ f.size }}</span>{% endif %}</a>

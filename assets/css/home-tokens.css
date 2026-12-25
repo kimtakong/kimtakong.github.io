@@ -1,0 +1,76 @@
+/* Design tokens of the home page.
+   Colour, spacing, type, radius, motion and focus come from an Astryx theme ("yard", @astryxdesign/core 0.7.35, MIT)
+   built with `astryx theme build` and resolved to plain values, so this static site needs no React.
+   Layout steps at the end follow the Hallmark scale. */
+@font-face { font-family: "Portfolio Sans"; src: url("../fonts/portfolio-sans.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Portfolio Serif"; src: url("../fonts/portfolio-serif.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --color-accent: #00369f;
+  --color-accent-muted: #c9d5eb;
+  --color-on-accent: #ffffff;
+  --color-background-body: #ffffff;
+  --color-background-muted: #f4f6fa;
+  --color-text-primary: #0e1624;
+  --color-text-secondary: #353d4c;
+  --color-icon-secondary: #68707c;
+  --color-border: #dbdee3;
+  --color-border-control: #7e8693;
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-10: 2.5rem;
+  --spacing-12: 3rem;
+  --radius-element: 0px;
+  --radius-container: 0px;
+  --duration-fast: 175ms;
+  --duration-medium: 410ms;
+  --ease-standard: cubic-bezier(0.24, 1, 0.4, 1);
+  --ease-entrance: cubic-bezier(0, 0, 0.2, 1);
+  --focus-outline-width: 3px;
+  --focus-outline-offset: 3px;
+  --font-family-body: "Portfolio Sans", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-family-heading: "Portfolio Serif", "Noto Serif KR", "Nanum Myeongjo", Batang, serif;
+  --font-size-sm: 0.8125rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5625rem;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* roles this page adds */
+  --color-text-muted: #5c6470;
+  --color-rule-firm: var(--color-text-primary);
+  --color-accent-hover: #002a7d;
+  --color-focus: var(--color-accent);
+  --color-scrim: rgb(14 22 36 / 0.82);
+  --shadow-sheet: 0 1px 3px rgb(14 22 36 / 0.1);
+
+  /* sizes */
+  --text-display: clamp(1.25rem, 7.6cqi, 2.75rem); /* one line, whatever the width of its column */
+  --text-section: clamp(1.625rem, 1.35rem + 0.8vw, 2rem);
+  --text-title: clamp(1.3125rem, 1.2rem + 0.4vw, 1.5rem);
+  --text-figure: clamp(2.25rem, 1.7rem + 1.4vw, 2.875rem);
+  --text-body: 1rem;
+  --text-small: 0.9375rem;
+  --text-caption: 0.875rem;
+
+  /* layout */
+  --container: 1320px;
+  --gutter: 40px;
+  --gap-columns: 32px;
+  --section-gap: 112px;
+  --section-pad: 32px;
+  --bar-height: 64px;
+  --rule-hair: 1px;
+  --rule-firm: 2px;
+  --z-bar: 300;
+}
+@media (max-width: 60rem) { :root { --gutter: 24px; --gap-columns: 24px; --section-gap: 80px; --section-pad: 24px; } }
+@media (max-width: 40rem) { :root { --gutter: 20px; --section-gap: 64px; --bar-height: 56px; } }

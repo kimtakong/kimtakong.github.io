@@ -1,0 +1,146 @@
+# 메인 화면의 "실적" 표와 첫 화면의 야드 그림(그림 1)이 함께 읽는 파일입니다.
+# 항목을 하나 추가하면 표에 한 줄, 그림에 상자 하나가 같이 늘어납니다. 최신 항목을 위에 씁니다.
+#
+#   id      주소에 쓰는 이름 (영문 소문자, 숫자, 하이픈)
+#   date    화면에 보이는 날짜
+#   sort    그림에서 쌓는 순서 (YYYY-MM). 비워 두면 그림에는 나오지 않습니다.
+#   type    논문 / 발표 / 수상 / 특허 / 과제 / 교육
+#   title   표에 보이는 제목          short   그림 옆에 보이는 짧은 이름
+#   note    제목 아래 한 줄           body    펼쳤을 때 보이는 설명
+#   cite    영문 서지 정보            image   펼쳤을 때 보이는 그림 (src, alt, w, h)
+#   files   첨부 (kind: pdf / video / link / image, label, href, size)
+#   planned true 이면 "예정"으로, 크레인이 들고 있는 상자로 그립니다.
+
+- id: soft-lifo
+  date: "Under review"
+  type: 논문
+  title: "라스트마일 배송 경로와 3차원 적재 통합 최적화"
+  note: "4인 공저, 3저자"
+  cite: "Soft-LIFO Constraint-Based Optimization for Combined Vehicle Routing and Three-Dimensional Loading in Last-Mile Logistics."
+  body: "김예린, 유태선, 김탁형, 배혜림. 익명화된 실제 택배 기록으로 네 가지 수요 시나리오를 만드는 데이터 증강 방식을 기획하고 적용했습니다."
+
+- id: thesis
+  date: "2027.02 예정"
+  sort: "2027-02"
+  planned: true
+  type: 논문
+  title: "석사학위논문: 조건부 잔여 생존함수 기반 수입 컨테이너 야드 적재 의사결정"
+  short: "석사학위논문"
+  note: "부산대학교 데이터사이언스전문대학원"
+  cite: "Yard Stacking Decisions for Import Containers Based on Conditional Residual Survival Functions: Effects of Prediction Representation and Re-querying on Rehandling."
+  body: "부산항 한 터미널의 컨테이너 392,475개(EDI 기록 약 140만 건)를 사용했습니다. 49일 적재 시뮬레이션에서 결정할 때마다 다시 예측한 입력이 적재 규칙 9개 모두에서 재취급을 5.0~42.8% 줄였습니다."
+  files:
+    - { kind: pdf, label: "학위논문 초록", href: "files/thesis_abstract.pdf", size: "3쪽, 126KB" }
+
+- id: apiems-2026
+  date: "2026.12"
+  sort: "2026-12"
+  type: 발표
+  title: "APIEMS 2026 구두 발표"
+  short: "APIEMS 2026 구두 발표"
+  note: "Asia Pacific Industrial Engineering and Management Systems Conference, 부산"
+  cite: "Takhyeong Kim, Minseop Kim, Hanbyeol Park, Hyerim Bae. Decision-Time Conditional Residual Survival Function for Import Container Stacking."
+  body: "적재 결정마다 분포를 다시 예측하면 점 예측을 다시 조회할 때보다 재취급이 17.4%, 분포를 처음 한 번만 예측할 때보다 12.2~23.8% 적었습니다."
+  files:
+    - { kind: pdf, label: "발표자료", href: "files/2026_apiems_crsf_slides.pdf", size: "30쪽, 2.9MB" }
+
+- id: busan-mayor-award
+  date: "2026.11"
+  sort: "2026-11"
+  type: 수상
+  title: "부산광역시장상 우수상"
+  short: "부산광역시장상 우수상"
+  note: "2026년 지산학 협력 교육과정 개설 및 PBL 지원사업"
+  body: "부산대학교 (책임교수 강상우, 참여교수 배혜림)"
+  image: { src: "images/award_busan_mayor_2026.jpg", alt: "부산광역시장상 우수상 상장, 2026년 11월 26일", w: 1350, h: 1800, caption: "상장, 2026년 11월 26일" }
+
+- id: tech-exchange-2026
+  date: "2026.10"
+  sort: "2026-10"
+  type: 발표
+  title: "4차년도 유망기술교류회 발표와 시연"
+  short: "유망기술교류회 발표와 시연"
+  note: "인간 중심 탄소중립 글로벌 공급망 연구센터(SCSC)"
+  cite: "Container Dwell Time Prediction and Stacking Location Decision Based on Conditional Residual Survival Functions."
+  body: "터미널 운영사를 포함한 약 70개 기업 앞에서 연구를 발표하고 프로그램을 시연했습니다."
+  files:
+    - { kind: video, label: "발표 영상", href: "https://www.youtube.com/watch?v=RadiuDs2zOs", size: "YouTube" }
+
+- id: tre-2026
+  date: "2026.08"
+  sort: "2026-08"
+  type: 논문
+  title: "생성형 AI와 머신러닝 협업 체류시간 예측"
+  short: "Transportation Research Part E 논문 게재"
+  note: "Transportation Research Part E 게재, 2저자"
+  cite: "Minseop Kim, Takhyeong Kim, Taekhyun Park, Hanbyeol Park, Hyerim Bae. Generative AI and Machine learning collaboration for container dwell time prediction via data standardization. Transportation Research Part E: Logistics and Transportation Review, 216, 105171."
+  body: "JCR 2025 Q1, Economics 분야 상위 2%(12/626), JIF 9.3."
+  files:
+    - { kind: link, label: "논문 원문", href: "https://doi.org/10.1016/j.tre.2026.105171", size: "DOI" }
+
+- id: technopark-2026
+  date: "2026.04~2026.11"
+  sort: "2026-04b"
+  type: 과제
+  title: "부산항 터미널 생산성 향상을 위한 AI 기반 컨테이너 야드 체류시간 예측 모델 개발"
+  short: "부산테크노파크 연구과제"
+  note: "부산테크노파크 지원, 참여연구원"
+
+- id: patent-2026
+  date: "2026.04"
+  sort: "2026-04a"
+  type: 특허
+  title: "컨테이너 체류시간 예측과 적재 전략 결정 방법 특허 출원"
+  short: "특허 출원"
+  note: "출원번호 10-2026-0066639, 2026년 4월 13일"
+  body: "생성형 인공지능과 머신러닝의 협업에 기반한 컨테이너 체류 시간 및 적재 전략 결정을 위한 컨테이너 적재 방법 및 컴퓨팅 장치. 발명자 배혜림, 김민섭, 김탁형, 박택현."
+
+- id: aaai-2026
+  date: "2026.01"
+  sort: "2026-01"
+  type: 교육
+  title: "AAAI 2026 참석"
+  short: "AAAI 2026 참석"
+  note: "인공지능 국제학술대회, 싱가포르"
+
+- id: kisti-2025
+  date: "2025.12"
+  sort: "2025-12"
+  type: 수상
+  title: "2025 KISTI AI/DATA 경진대회 최우수상"
+  short: "KISTI AI/DATA 경진대회 최우수상"
+  note: "국가과학기술연구회 이사장상"
+  body: "작물 유용 물질 생산성 예측 모델"
+  files:
+    - { kind: link, label: "수상작 보기", href: "https://aida.kisti.re.kr/data/afabd0ff-d22b-4ced-9dee-93094fb5276b", size: "KISTI AIDA" }
+
+- id: kiie-2025
+  date: "2025.11"
+  sort: "2025-11"
+  type: 발표
+  title: "대한산업공학회 추계학술대회 구두 발표"
+  short: "대한산업공학회 구두 발표"
+  note: "작업 부하 기반 동적 충전 최적화 전략을 통한 AGV 운영 효율 개선"
+  body: "김탁형, 서준혁, 김도희, 이호인, 배혜림. 2025 대한산업공학회 추계학술대회, 1845~1856쪽."
+  files:
+    - { kind: pdf, label: "발표 논문", href: "files/2025_kiie_agv_charging.pdf", size: "12쪽, 2.0MB" }
+    - { kind: link, label: "DBpia", href: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12484293", size: "웹" }
+
+- id: scsc
+  date: "2025.09~2027.02"
+  sort: "2025-09"
+  type: 과제
+  title: "인간 중심 탄소중립 글로벌 공급망 연구센터(SCSC)"
+  short: "SCSC 연구센터 과제 참여"
+  note: "선도연구센터(ERC) 사업"
+  body: "부산항 EDI 기록으로 수입 컨테이너 체류시간을 예측하고 야드 적재 의사결정에 적용합니다. 데이터 처리, 생성형 AI 기반 비정형 정보 표준화, 머신러닝과 생존모델, 적재 시뮬레이션 검증을 포함합니다."
+
+- id: oxml-2025
+  date: "2025.08"
+  sort: "2025-08"
+  type: 교육
+  title: "옥스퍼드 머신러닝 서머스쿨(OxML)"
+  short: "옥스퍼드 머신러닝 서머스쿨"
+  note: "MLx Representation Learning & GenAI 과정, University of Oxford"
+  files:
+    - { kind: link, label: "홈페이지", href: "https://www.oxfordml.school/", size: "웹" }

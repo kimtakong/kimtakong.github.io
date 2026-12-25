@@ -1,0 +1,11 @@
+<section class="sec" id="profile" aria-labelledby="profile-h">
+  <div class="wrap sec__grid">
+    <header class="sec__head"><h2 id="profile-h">약력</h2></header>
+    <div class="bio">
+      {% assign p = site.data.profile %}
+      <div><h3>학력</h3>{% include home/bio-list.html items=p.education %}</div>
+      <div><h3>경력</h3>{% include home/bio-list.html items=p.experience %}</div>
+      <div><h3>기술과 자격</h3>{% include home/bio-list.html items=p.skills %}</div>
+    </div>
+  </div>
+</section>

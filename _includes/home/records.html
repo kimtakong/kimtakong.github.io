@@ -1,0 +1,37 @@
+{%- assign types = "논문,발표,수상,특허,과제,교육" | split: "," -%}
+<section class="sec" id="records" aria-labelledby="records-h">
+  <div class="wrap sec__grid">
+    <header class="sec__head sec__head--sticky">
+      <h2 id="records-h">실적</h2>
+      <div class="filter" role="group" aria-label="실적 종류 고르기">
+        <button type="button" aria-pressed="true" data-type="">전체 <span>{{ site.data.records | size }}</span></button>
+        {%- for t in types %}{% assign n = site.data.records | where: "type", t | size %}{% if n > 0 %}
+        <button type="button" aria-pressed="false" data-type="{{ t }}">{{ t }} <span>{{ n }}</span></button>{% endif %}{% endfor %}
+      </div>
+    </header>
+    <ol class="recs">
+      {%- for r in site.data.records %}
+      {%- if r.body or r.cite or r.image %}{% assign more = true %}{% else %}{% assign more = false %}{% endif %}
+      <li class="rec" id="r-{{ r.id }}" data-type="{{ r.type }}">
+        <{% if more %}details{% else %}div{% endif %} class="rec__main">
+          <{% if more %}summary{% else %}div{% endif %} class="rec__row">
+            <span class="rec__date">{{ r.date }}</span>
+            <span class="rec__type">{{ r.type }}</span>
+            <span class="rec__title"><b>{{ r.title }}</b>{% if r.note %}<span class="rec__note">{{ r.note }}</span>{% endif %}</span>
+            {% if more %}<svg class="i rec__mark" aria-hidden="true"><use href="#i-chevron"/></svg>{% endif %}
+          </{% if more %}summary{% else %}div{% endif %}>
+          {% if more %}<div class="rec__more">
+            {% if r.image %}<a class="rec__image" href="{{ r.image.src }}" data-zoom="{{ r.image.caption | escape }}"><img src="{{ r.image.src }}" width="{{ r.image.w }}" height="{{ r.image.h }}" alt="{{ r.image.alt }}" loading="lazy"></a>{% endif %}
+            {% if r.cite %}<p class="rec__cite" lang="en">{{ r.cite }}</p>{% endif %}
+            {% if r.body %}<p>{{ r.body }}</p>{% endif %}
+          </div>{% endif %}
+        </{% if more %}details{% else %}div{% endif %}>
+        {% if r.files or r.image %}<p class="files rec__files">
+          {%- if r.image %}<a class="file" href="{{ r.image.src }}" data-zoom="{{ r.image.caption | escape }}"><svg class="i" aria-hidden="true"><use href="#i-image"/></svg><span class="file__name">상장</span></a>{% endif -%}
+          {%- for f in r.files %}{% include home/file.html f=f short=true %}{% endfor -%}
+        </p>{% endif %}
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>

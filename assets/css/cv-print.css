@@ -1,0 +1,47 @@
+/* The CV on paper. Screen styles are untouched; only .print-only lives outside the print block. */
+.print-only { display: none; }
+
+@page { size: A4; margin: 13mm 15mm 14mm; }
+
+@media print {
+  html, body { background: #fff; }
+  body { font-size: 9.6pt; line-height: 1.45; animation: none; }
+  .print-only { display: inline; }
+  .screen-only, .masthead, .navicon, .award-cert, .demo-video, .author__urls_sm { display: none !important; }
+
+  /* The sidebar becomes the head of the first page */
+  #main { max-width: none; margin: 0; padding: 0; animation: none; }
+  .sidebar { float: none !important; width: 100% !important; margin: 0 0 5mm; padding: 0 0 4mm; position: static !important; transform: none; border-bottom: 1.5pt solid #00369f; }
+  .stickyfill-clone { display: none !important; }
+  .profile_box { display: grid !important; grid-template-columns: 25mm 1fr; column-gap: 6mm; align-items: center; }
+  .author__avatar { display: block; width: 25mm; grid-row: 1 / span 2; }
+  .author__avatar img { width: 25mm; min-width: 0; max-width: 25mm; padding: 0; border: 0; }
+  .author__content { display: block; padding: 0; line-height: 1.3; align-self: end; }
+  .sidebar .author__name { margin: 0; font-size: 17pt; line-height: 1.2; }
+  .author__bio { margin: 1mm 0 0; font-size: 9.6pt !important; }
+  .author__urls-wrapper { display: block; width: auto; margin: 0 !important; justify-self: start; align-self: start; text-align: left; }
+  .author__urls { display: flex !important; flex-wrap: wrap; justify-content: flex-start; gap: 0 5mm; position: static !important; margin: 1.5mm 0 0 !important; padding: 0 !important; border: 0 !important; box-shadow: none !important; }
+  .author__urls::before, .author__urls::after { display: none !important; }
+  .author__urls li { margin: 0; font-size: 9pt !important; white-space: nowrap; }
+  .author__urls a { display: inline; padding: 0; margin: 0; }
+
+  /* One column of text */
+  .page { float: none !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+  .page__inner-wrap, .page__content { float: none !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+  .page__content #about-me { display: none; }
+  .page__content h1 { margin: 5mm 0 2.5mm; padding-bottom: 1mm; font-size: 12.5pt; border-bottom-width: 1pt; break-after: avoid; }
+  .page__content #education { break-before: page; } /* education, work and skills stay together */
+  .page__content h2 { margin: 4mm 0 1.5mm; font-size: 10.5pt; break-after: avoid; }
+  .page__content p { margin: 0 0 2mm; line-height: 1.5; font-size: inherit; }
+  .page__content ul { margin: 0 0 2mm; }
+  .page__content li { margin-bottom: 1.8mm; line-height: 1.45; break-inside: avoid; }
+  .page__content li small { margin-top: .6mm; font-size: 8.6pt; }
+  .ko-summary { margin: 3mm 0; padding: 2.5mm 4mm; font-size: 9pt; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* Project cards stay three across; the demo video prints as a screenshot under Software */
+  .proj-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 4mm; margin-bottom: 4mm; padding-right: .3mm; }
+  .proj-card { break-inside: avoid; box-shadow: none; }
+  .proj-card__body { padding: 2.5mm 3mm 3mm; font-size: 7.6pt; line-height: 1.5; }
+  .proj-card__fig { aspect-ratio: 16 / 10; }
+  .print-shot { display: block; width: 92mm; height: auto; margin: 2mm 0 0; }
+}

@@ -1,0 +1,45 @@
+# 메인 화면의 "약력". sort 를 적은 항목은 그림 1의 상자로도 나옵니다.
+education:
+  - id: ms
+    date: "2025.03~2027.02"
+    sort: "2025-03"
+    title: "부산대학교 데이터사이언스전문대학원"
+    note: "데이터사이언스 석사과정, 2027년 2월 졸업 예정"
+    more: "산업공학 BAELAB 연구실, 지도교수 배혜림"
+    short: "부산대학교 석사과정 입학"
+  - id: bs
+    date: "2018.03~2024.02"
+    sort: "2024-02"
+    title: "국립부경대학교 시스템경영공학부"
+    note: "시스템경영공학 학사 (산업공학)"
+    short: "국립부경대학교 졸업"
+
+experience:
+  - id: kiost
+    date: "2024.10~2025.01"
+    sort: "2024-10"
+    title: "한국해양과학기술원(KIOST)"
+    note: "계약직 연구원, 데이터 사이언티스트"
+    more: "기후, 항만, 지질 데이터 전처리와 머신러닝 분석"
+    short: "한국해양과학기술원 연구원"
+  - id: hyperlogic
+    date: "2023.07~2023.08"
+    sort: "2023-07"
+    title: "주식회사 하이퍼로직"
+    note: "인턴"
+    more: "웹 크롤링, MongoDB 데이터 적재"
+    short: "하이퍼로직 인턴"
+
+skills:
+  - id: python
+    title: "Python"
+    note: "생존분석(이산시간, AFT 모형), XGBoost, 시뮬레이션"
+  - id: sql
+    title: "SQL, three.js"
+    note: "데이터 추출과 정제, 웹 3D 시각화"
+  - id: adsp
+    date: "2023.03"
+    sort: "2023-03"
+    title: "데이터분석 준전문가(ADsP)"
+    note: "한국데이터산업진흥원"
+    short: "데이터분석 준전문가(ADsP) 취득"

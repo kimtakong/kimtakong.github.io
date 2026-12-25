@@ -1,0 +1,55 @@
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <h1 lang="en">Decision Support Research</h1>
+
+      <div class="me">
+        <img class="me__photo" src="images/profile.jpg" width="354" height="354" alt="김탁형 프로필 사진">
+        <div class="me__head">
+          <p class="me__name">김탁형 <span lang="en">Takhyeong Kim</span></p>
+          <p class="me__role"><span>의사결정 지원을 위한</span> <span>머신러닝 및 시뮬레이션 연구자</span></p>
+        </div>
+        <dl class="me__info">
+          <dt>소속</dt><dd>부산대학교 데이터사이언스전문대학원 석사과정</dd>
+          <dt>졸업</dt><dd>2027년 2월 예정</dd>
+          <dt>연구실</dt><dd><span>산업공학 BAELAB,</span> <span>지도교수 배혜림</span><br><a href="https://pnubaelab.github.io/" target="_blank" rel="noopener">pnubaelab.github.io</a></dd>
+        </dl>
+        <p class="me__links">
+          <a href="mailto:{{ site.author.email }}">이메일</a>
+          <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="{{ site.author.orcid }}" target="_blank" rel="noopener">ORCID</a>
+          <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
+
+      <div class="cv">
+        <a class="cv__sheet" href="{{ page.cv.file }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ page.cv.thumb }}" width="{{ page.cv.thumb_w }}" height="{{ page.cv.thumb_h }}" alt=""></a>
+        <div class="cv__body">
+          <p class="cv__name"><svg class="i" aria-hidden="true"><use href="#i-clip"/></svg>{{ page.cv.name }}</p>
+          <p class="cv__meta">PDF, {{ page.cv.pages }}쪽, {{ page.cv.size }}. 전체 이력, 영문과 국문</p>
+          <p class="cv__act">
+            <a class="btn" href="{{ page.cv.file }}" target="_blank" rel="noopener">CV 열기</a>
+            <a href="{{ page.cv.file }}" download="{{ page.cv.name }}">내려받기</a>
+            <a href="cv.html">웹페이지로 보기</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="yard">
+      <div class="yard__stage" data-yard></div>
+      <div class="yard__read">
+        <p class="yard__date"></p>
+        <p class="yard__title"></p>
+        <p class="yard__why">상자 하나가 이력 하나입니다.</p>
+        <a class="yard__open" href="#records">자세히 보기</a>
+      </div>
+      <figcaption><b>그림 1.</b> 이력 야드. 상자 하나가 이력 하나입니다. 아래 상자를 꺼내려면 위에 쌓인 상자부터 옮겨야 하며, 이 재취급을 줄이는 것이 학위논문의 주제입니다.</figcaption>
+    </figure>
+  </div>
+</section>
+<script type="application/json" id="yard-data">[
+{%- assign sep = "" -%}
+{%- for r in site.data.records -%}{%- if r.sort -%}{{ sep }}{"id":{{ r.id | jsonify }},"sort":{{ r.sort | jsonify }},"planned":{{ r.planned | default: false }},"date":{{ r.date | jsonify }},"title":{{ r.short | jsonify }},"href":"#r-{{ r.id }}"}{%- assign sep = "," -%}{%- endif -%}{%- endfor -%}
+{%- for group in site.data.profile -%}{%- for r in group[1] -%}{%- if r.sort -%}{{ sep }}{"id":{{ r.id | jsonify }},"sort":{{ r.sort | jsonify }},"planned":false,"date":{{ r.date | jsonify }},"title":{{ r.short | jsonify }},"href":"#p-{{ r.id }}"}{%- assign sep = "," -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+]</script>

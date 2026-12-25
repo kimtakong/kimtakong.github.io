@@ -1,0 +1,50 @@
+<section class="sec" id="works" aria-labelledby="works-h">
+  <div class="wrap">
+    <header class="sec__head sec__head--row">
+      <h2 id="works-h">대표 연구</h2>
+      <p>세 연구 모두 실제 물류 기록을 사용했습니다.</p>
+    </header>
+{%- assign fig = 1 -%}
+{% for w in site.data.works %}
+    <article class="work" id="{{ w.id }}">
+      <div class="work__result">
+        <p class="work__value{% if w.result.state %} work__value--state{% endif %}">{{ w.result.value }}</p>
+        {% if w.result.label %}<p class="work__label">{{ w.result.label }}</p>{% endif %}
+        {% if w.result.note %}<p class="work__note">{{ w.result.note }}</p>{% endif %}
+      </div>
+      <div class="work__body">
+        <h3>{{ w.title }}</h3>
+        <p class="work__formal"{% if w.formal_lang %} lang="{{ w.formal_lang }}"{% endif %}>{{ w.formal }}</p>
+        <p class="work__status">{{ w.status }}</p>
+        <p class="work__text">{{ w.text }}</p>
+        <dl class="work__role"><dt>맡은 일</dt><dd>{{ w.role }}</dd></dl>
+        {% if w.files %}<p class="files">{% for f in w.files %}{% include home/file.html f=f %}{% endfor %}</p>{% endif %}
+      </div>
+      <div class="work__side">
+      {% if w.id == "work-thesis" %}{% assign fig = fig | plus: 1 %}
+        <figure class="left">
+          <p class="left__title">야드에 들어온 지 똑같이 48시간,<br>앞으로 남은 시간은 다릅니다.</p>
+          <ul class="left__bars">
+            <li><span class="left__k">도착한 전자문서 없음</span><span class="left__v">144시간</span><i style="--w:100%"></i></li>
+            <li><span class="left__k">통관 문서 도착</span><span class="left__v">27시간</span><i style="--w:18.75%"></i></li>
+            <li><span class="left__k">트럭 반출 예고 도착</span><span class="left__v">3시간</span><i style="--w:2.083%"></i></li>
+          </ul>
+          <figcaption><b>그림 {{ fig }}.</b> 실제 컨테이너 세 개의 예측 중앙값 (APIEMS 2026 발표자료 14쪽)</figcaption>
+        </figure>
+      {% endif %}
+      {% if w.example %}
+        <dl class="turn">
+          <dt>{{ w.example.from_label }}</dt><dd lang="en">{{ w.example.from }}</dd>
+          <dt>{{ w.example.to_label }}</dt><dd><b>{{ w.example.to }}</b> {{ w.example.to_note }}</dd>
+        </dl>
+      {% endif %}
+      {% assign fig = fig | plus: 1 %}
+        <figure class="paper{% if w.figure.h > w.figure.w %} paper--tall{% endif %}">
+          <a href="{{ w.figure.src }}" data-zoom="그림 {{ fig }}. {{ w.figure.caption | escape }}"><img src="{{ w.figure.src }}" width="{{ w.figure.w }}" height="{{ w.figure.h }}" alt="{{ w.figure.alt }}" loading="lazy"></a>
+          <figcaption><b>그림 {{ fig }}.</b> {{ w.figure.caption }}</figcaption>
+        </figure>
+      </div>
+    </article>
+{% endfor %}
+  </div>
+</section>
