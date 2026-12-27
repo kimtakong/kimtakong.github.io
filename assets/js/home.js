@@ -1,4 +1,4 @@
-/* The home page's behaviour: figure 1, the record filter, the lightbox, the section marker in the top bar. */
+/* The home page's behaviour: the record yard, the record filter, the lightbox, the section marker in the top bar. */
 (() => {
   "use strict";
   const $ = (s, el = document) => el.querySelector(s);
@@ -33,20 +33,17 @@
   addEventListener("hashchange", () => reveal(decodeURIComponent(location.hash.slice(1))));
   if (hash) reveal(hash);
 
-  /* ---- Figure 1: the record yard ---- */
+  /* ---- The record yard ---- */
   const stage = $("[data-yard]"), data = $("#yard-data");
   if (stage && data && window.recordYard) {
     const records = JSON.parse(data.textContent);
-    const out = { date: $(".yard__date"), title: $(".yard__title"), why: $(".yard__why"), open: $(".yard__open") };
+    const out = { date: $(".yard__date"), title: $(".yard__title"), open: $(".yard__open") };
     const keys = document.createElement("ul");
     keys.className = "yard__keys";
     let ready = false;
-    const yard = window.recordYard(stage, records, (r, n, by) => {
+    const yard = window.recordYard(stage, records, (r) => {
       out.date.textContent = r.date;
       out.title.textContent = r.title;
-      out.why.textContent = by === "rest" ? "다음에 쌓일 상자를 크레인이 들고 있습니다. 다른 상자도 골라 보세요."
-        : n ? `꺼내려면 위에 쌓인 ${n}개를 먼저 옮겨야 합니다.`
-        : "맨 위에 있어 바로 꺼낼 수 있습니다.";
       out.open.href = r.href;
       out.open.setAttribute("aria-label", `${r.title} 자세히 보기`);
       if (ready) mark(r);

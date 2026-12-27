@@ -1,5 +1,5 @@
 /*
- * 그림 1, 이력 야드. 상자 하나가 이력 하나이고, 상자를 고르면 야드 크레인이
+ * 첫 화면의 이력 야드. 상자 하나가 이력 하나이고, 상자를 고르면 야드 크레인이
  * 그 베이로 가서 위에 쌓인 상자부터 들어 올립니다 (터미널에서 말하는 재취급).
  *
  * A figure in the Hairline style. The projection, the rounded solids and the

@@ -1,10 +1,7 @@
 <section class="sec" id="works" aria-labelledby="works-h">
   <div class="wrap">
-    <header class="sec__head sec__head--row">
-      <h2 id="works-h">대표 연구</h2>
-      <p>세 연구 모두 실제 물류 기록을 사용했습니다.</p>
-    </header>
-{%- assign fig = 1 -%}
+    <header class="sec__head"><h2 id="works-h">대표 연구</h2></header>
+{%- assign fig = 0 -%}
 {% for w in site.data.works %}
     <article class="work" id="{{ w.id }}">
       <div class="work__result">
@@ -13,11 +10,10 @@
         {% if w.result.note %}<p class="work__note">{{ w.result.note }}</p>{% endif %}
       </div>
       <div class="work__body">
-        <h3>{{ w.title }}</h3>
-        <p class="work__formal"{% if w.formal_lang %} lang="{{ w.formal_lang }}"{% endif %}>{{ w.formal }}</p>
+        <h3{% if w.title_lang %} lang="{{ w.title_lang }}"{% endif %}>{{ w.title }}</h3>
         <p class="work__status">{{ w.status }}</p>
         <p class="work__text">{{ w.text }}</p>
-        <dl class="work__role"><dt>맡은 일</dt><dd>{{ w.role }}</dd></dl>
+        <dl class="work__role"><dt>기여</dt><dd>{{ w.role }}</dd></dl>
         {% if w.files %}<p class="files">{% for f in w.files %}{% include home/file.html f=f %}{% endfor %}</p>{% endif %}
       </div>
       <div class="work__side">

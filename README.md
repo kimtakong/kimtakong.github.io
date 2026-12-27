@@ -12,7 +12,7 @@ Built with Jekyll on the [AcadHomepage](https://github.com/RayeRen/acad-homepage
 
 ## Editing
 
-- `_data/records.yml` the record table and the container yard (figure 1); one entry adds one row and one box
+- `_data/records.yml` the record table and the container yard on the first screen; one entry adds one row and one box
 - `_data/works.yml` the three selected studies
 - `_data/profile.yml` education, experience, skills
 - `_pages/cv.md` the CV page
@@ -31,7 +31,7 @@ A new record goes into both `_data/records.yml` and `_pages/cv.md`.
 
 - `assets/css/home-tokens.css` colours, sizes, spacing (an Astryx theme resolved to plain CSS)
 - `assets/css/home.css` layout
-- `assets/js/yard.js` figure 1, `assets/js/home.js` filter, lightbox, links
+- `assets/js/yard.js` the container yard, `assets/js/home.js` filter, lightbox, links
 - `assets/fonts/portfolio-*.woff2` hold only the letters used on the page; newer letters load from the web font CDNs
 - Licences of the borrowed parts: `assets/THIRD_PARTY_NOTICES.txt`
 
